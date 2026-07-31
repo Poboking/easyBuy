@@ -1,5 +1,7 @@
 package org.kgc.easybug.Entity;
 
+import java.util.Date;
+
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -7,8 +9,9 @@ import lombok.NoArgsConstructor;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class easybuy_product_category {
-    private int epc_id;
-    private String epc_name;
-    private int epc_parent_id;
+public class easybuyNews {
+    private int en_id;
+    private String en_title;
+    private String en_content;
+    private Date en_create_time;
 }

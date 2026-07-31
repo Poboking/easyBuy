@@ -8,7 +8,7 @@ import java.util.Date;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class easybuy_user {
+public class easybuyUser {
     private String eu_user_id;
     private String eu_user_name;
     private String eu_password;

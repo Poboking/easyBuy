@@ -8,7 +8,7 @@ import java.util.Date;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class easybuy_comment {
+public class easybuyComment {
     private int ec_id;
     private String ec_reply;
     private String ec_content;

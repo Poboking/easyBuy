@@ -1,12 +1,12 @@
-package org.kgc.easybug.Dao.Impl;
+package org.kgc.easybug.Dao.User.Impl;
 
 import org.kgc.easybug.Dao.BaseDao;
-import org.kgc.easybug.Dao.ManageUsers;
-import org.kgc.easybug.Entity.easybuy_user;
+import org.kgc.easybug.Dao.User.ManageUsers;
+import org.kgc.easybug.Entity.easybuyUser;
 
 public class ManageUsersImpl extends BaseDao implements ManageUsers {
     @Override
-    public int updateUser(easybuy_user user) {
+    public int updateUser(easybuyUser user) {
         try{
             String sql = "update easybuy_user set eu_user_id=?";
             ps=conn.prepareStatement(sql);

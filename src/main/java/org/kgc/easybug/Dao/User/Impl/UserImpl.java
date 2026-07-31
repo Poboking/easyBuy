@@ -1,12 +1,12 @@
-package org.kgc.easybug.Dao.Impl;
+package org.kgc.easybug.Dao.User.Impl;
 
 import org.kgc.easybug.Dao.BaseDao;
-import org.kgc.easybug.Dao.User;
-import org.kgc.easybug.Entity.easybuy_user;
+import org.kgc.easybug.Dao.User.User;
+import org.kgc.easybug.Entity.easybuyUser;
 
 public class UserImpl extends BaseDao implements User {
     @Override
-    public int registerUser(easybuy_user user) {
+    public int registerUser(easybuyUser user) {
         try{
             String sql = "insert into easybuy_user values(default,?,?,?,?,?,?,?,?,?,?)";
             executeUpdate(sql,
@@ -28,9 +28,9 @@ public class UserImpl extends BaseDao implements User {
 
     //登录
     @Override
-    public int login(easybuy_user user) {
+    public int login(easybuyUser user) {
         try{
-            String sql = "select eu_password,eu_user_name from easybuy_user where eu_user_name = ? and eu_password = ?";
+            String sql = "select eu_password,eu_user_name from easybuy.easybuy_user where eu_user_name = ? and eu_password = ?";
             ps = conn.prepareStatement(sql);
 
             ps.setString(1, user.getEu_user_name());
