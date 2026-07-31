@@ -30,7 +30,7 @@ public class UserImpl extends BaseDao implements User {
     @Override
     public int login(easybuyUser user) {
         try{
-            String sql = "select eu_password,eu_user_name from easybuy.easybuy_user where eu_user_name = ? and eu_password = ?";
+            String sql = "select eu_password,eu_user_name from easybuy_user where eu_user_name = ? and eu_password = ?";
             ps = conn.prepareStatement(sql);
 
             ps.setString(1, user.getEu_user_name());
@@ -38,6 +38,7 @@ public class UserImpl extends BaseDao implements User {
 
             rs = ps.executeQuery();
             if (rs.next()){
+                if (rs.getString("eu_password").equals(user.getEu_password()) && rs.getString("eu_user_name").equals(user.getEu_user_name()))
                 System.out.println("登录成功");
                 return 1;
             }else {
