@@ -9,7 +9,7 @@ import java.math.BigDecimal;
 @Data
 @AllArgsConstructor
 @NoArgsConstructor
-public class easybuy_order {
+public class easybuyOrder {
     private int eod_id;
     private int eo_id;
     private int ep_id;
